@@ -619,3 +619,250 @@ trailer
 startxref
 468312
 %%EOF
+1 0 obj
+<<
+/F1 2 0 R
+/F1-0 44 0 R
+/F2 45 0 R
+/F2+0 26 0 R
+/F3+0 30 0 R
+/F4+0 34 0 R
+>>
+endobj
+6 0 obj
+<<
+/Annots [ 5 0 R ]
+/Contents 38 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Parent 37 0 R
+/Resources <<
+/Font 1 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+/XObject <<
+/FormXob.a7956718eb1f8cb3928f4f35b42001d9 3 0 R
+>>
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+38 0 obj
+[ 46 0 R 47 0 R ]
+endobj
+44 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+45 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+46 0 obj
+<<
+/Length 2700
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.843137 .894118 .878431 RG
+n 55 43 m 540 43 l S
+.305882 .384314 .376471 rg
+BT 1 0 0 1 55 29 Tm /F2+0 8 Tf 9.6 TL (EMSI Casablanca  /  Adam ELMERABET) Tj T* ET
+BT 1 0 0 1 534.9102 29 Tm /F2+0 8 Tf 9.6 TL (1) Tj T* ET
+q
+1 0 0 1 61 741.89 cm
+Q
+q
+1 0 0 1 61 598.4061 cm
+q
+320 0 0 143.4839 0 0 cm
+/FormXob.a7956718eb1f8cb3928f4f35b42001d9 Do
+Q
+Q
+q
+1 0 0 1 61 533.4061 cm
+Q
+q
+1 0 0 1 61 518.4061 cm
+q
+0 .411765 .266667 rg
+BT 1 0 0 1 0 5 Tm /F3+0 10 Tf 15 TL (TRAVAIL ACAD\001MIQUE / TEST 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 441.4061 cm
+q
+BT 1 0 0 1 0 40 Tm 34 TL .090196 .172549 .164706 rg /F3+0 28 Tf 34 TL (Cahier des charges) Tj  T* (et rapport de validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 408.4061 cm
+q
+0 .411765 .266667 rg
+BT 1 0 0 1 0 6 Tm /F3+0 13 Tf 19 TL (Prise en main de PyTorch, r\002gression et classification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 379.4061 cm
+Q
+q
+1 0 0 1 61 257.4061 cm
+q
+.870588 .933333 .909804 rg
+n 0 122 478 -24.4 re f*
+1 1 1 rg
+n 0 97.6 478 -24.4 re f*
+.956863 .972549 .968627 rg
+n 0 73.2 478 -24.4 re f*
+1 1 1 rg
+n 0 48.8 478 -24.4 re f*
+.956863 .972549 .968627 rg
+n 0 24.4 478 -24.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 103.6 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F3+0 8.4 Tf 12.4 TL (\001tudiant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141 103.6 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F3+0 8.4 Tf 12.4 TL (Adam ELMERABET) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 79.2 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (Fili\001re) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141 79.2 cm
+q
+BT 1 0 0 1 0 4 Tm 12.4 TL .305882 .384314 .376471 rg /F2+0 8.4 Tf 12.4 TL (Intelligence Artificielle & Data \002 5\003 ann\004e) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 54.8 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (Mati\001re) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141 54.8 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (IA g\004n\004rative multimodale) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 30.4 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (\005tablissement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141 30.4 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (EMSI Casablanca) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 6 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (Ann\004e universitaire) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141 6 cm
+q
+.305882 .384314 .376471 rg
+BT 1 0 0 1 0 4 Tm /F2+0 8.4 Tf 12.4 TL (2026\0062027) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 61 231.4061 cm
+Q
+q
+1 0 0 1 61 219.0061 cm
+q
+BT 1 0 0 1 0 4 Tm 12.4 TL 0 .411765 .266667 rg /F2+0 8.4 Tf 12.4 TL (D\004p\007t GitHub du devoir) Tj .305882 .384314 .376471 rg ( \002 R\004vision de r\004f\004rence ) Tj /F3+0 8.4 Tf 12.4 TL (b36f04b) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+47 0 obj
+<<
+/Length 165
+>>
+stream
+q
+0.0 0.0 595.28 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.1 0.23 0.19 rg
+BT
+/F2 8.4 Tf
+10.08 TL
+ET
+BT
+1 0 0 1 425 365.0061 Tm
+(Groupe G4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+48 0 obj<<
+/Type /XRef
+/Size 49
+/Root 35 0 R
+/Filter /FlateDecode
+/Index [ 1 1 6 1 38 1 44 4 ]
+/W [ 1 4 1 ]
+/Prev 468312
+/ID [ <b51b667fe13f20f8761ec7b8e4f17046> <b51b667fe13f20f8761ec7b8e4f17046> ]
+/Length 35
+>>
+stream
+xœcd`×\ÈÀ$ÿƒHmQ0i&ƒHiv• f»æ
+endstream
+endobj
+startxref
+473006
+%%EOF
