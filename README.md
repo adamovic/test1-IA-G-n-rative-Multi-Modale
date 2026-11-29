@@ -4,6 +4,6 @@
 
 **Adam ELMERABET · G4 · IA Générative Multi Modale**
 
-[Consulter le cahier des charges en PDF](./Cahier-des-charges.pdf)
+[Cahier-des-charges-AP2.pdf](https://github.com/user-attachments/files/35574742/Cahier-des-charges-AP2.pdf)
 
 Le rapport présente les tests de régression de salaire, de classification Iris et de reconnaissance de chiffres MNIST (MLP et CNN), avec les captures des résultats et les figures des notebooks.
