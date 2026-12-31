@@ -11,7 +11,7 @@ Ce dépôt reprend la démonstration du cours sur les bases de PyTorch, puis ré
 | 3. Chiffres MNIST | MLP 784 → 128 → 10 | 97,58 % |
 | 4. Chiffres MNIST | CNN à 2 convolutions | 98,88 % |
 
-Ces valeurs viennent des sorties enregistrées dans [Activité pratique Bases de Pytorch.ipynb](<./Activité pratique Bases de Pytorch.ipynb>), exécuté sur CPU avec PyTorch 2.14.1. Un nouvel entraînement peut donner des valeurs légèrement différentes.
+Ces valeurs viennent des sorties enregistrées dans [Activité pratique Bases de Pytorch.ipynb](./Activite%CC%81%20pratique%20Bases%20de%20Pytorch.ipynb), exécuté sur CPU avec PyTorch 2.14.1. Un nouvel entraînement peut donner des valeurs légèrement différentes.
 
 ## Partie 1 : les bases
 
@@ -36,6 +36,8 @@ optimizer.step()                   # mettre à jour les poids
 ![Salaire selon l'ancienneté et l'expertise](docs/figures/ex1-salaires.png)
 
 **Modèle.** `nn.Linear(2, 1)`, perte MSE, optimiseur SGD, 500 époques. Les entrées sont normalisées avec la moyenne et l'écart-type du jeu d'entraînement.
+
+![Perte d'entraînement de la régression](docs/figures/ex1-perte.png)
 
 | Mesure | Obtenu | Valeur de génération |
 |---|---|---|
